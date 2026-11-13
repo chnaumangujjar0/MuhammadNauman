@@ -86,17 +86,6 @@ I'm a Software Engineering student at the **University of Agriculture Faisalabad
 - Real-time features with Socket.IO
 - Media pipelines with Multer and Cloudinary
 
-## Roadmap
-
-What I'm working on next to strengthen my projects:
-
-- [ ] Automated tests for tenant isolation, permissions, and stock concurrency
-- [ ] CI pipeline with GitHub Actions (lint, type-check, tests)
-- [ ] Health-check endpoint and Redis-backed rate limiting and Socket.IO adapter
-- [ ] Docker setup for local development
-- [ ] Per-hospital time zone support in CareBase
-
----
 
 ## GitHub Stats
 
